@@ -1,0 +1,30 @@
+# 25 Christmas greetings: Lebanese first, English second, Hindi third, Marathi fourth.
+# Format: (language_name, wish)
+
+LANGUAGES_25 = [
+    ("Lebanese", "Miled Majid"),
+    ("English", "Merry Christmas"),
+    ("Hindi", "Christmas Ki Shubhkamnayein"),
+    ("Marathi", "Christmaschya Shubhechha"),
+    ("Spanish", "Feliz Navidad"),
+    ("French", "Joyeux Noel"),
+    ("German", "Frohe Weihnachten"),
+    ("Italian", "Buon Natale"),
+    ("Portuguese", "Feliz Natal"),
+    ("Russian", "S Rozhdestvom"),
+    ("Japanese", "Meri Kurisumasu"),
+    ("Korean", "Meri Keuriseumaseu"),
+    ("Mandarin", "Shengdan Kuaile"),
+    ("Bengali", "Borodiner Shubhechha"),
+    ("Tamil", "Christmas Vazhthukkal"),
+    ("Telugu", "Christmas Subhakankshalu"),
+    ("Gujarati", "Natalni Shubhechha"),
+    ("Punjabi", "Christmas Mubarak"),
+    ("Malayalam", "Christmas Ashamsakal"),
+    ("Kannada", "Christmas Shubhashayagalu"),
+    ("Turkish", "Mutlu Noeller"),
+    ("Greek", "Kala Christougenna"),
+    ("Polish", "Wesolych Swiat"),
+    ("Dutch", "Vrolijk Kerstfeest"),
+    ("Swedish", "God Jul"),
+]

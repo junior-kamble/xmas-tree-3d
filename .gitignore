@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+output/*.mp4
+output/*.mov
+assets/*.mp3
+assets/*.wav
+.DS_Store
